@@ -1,0 +1,1 @@
+export const googleAuth = () => { /* Google OAuth logic */ };

@@ -1,0 +1,1 @@
+// Visual component for lead scoring badge/stars

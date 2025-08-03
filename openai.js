@@ -1,0 +1,1 @@
+export const generateContent = async (prompt) => { /* OpenAI logic */ };
